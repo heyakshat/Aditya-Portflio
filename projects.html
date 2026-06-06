@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work — Aditya Sharma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="page">
+      <a href="index.html" class="logo">ADITYA</a>
+      <button class="mobile-toggle" id="menuToggle" aria-label="Menu">Menu</button>
+      <ul class="navbar" id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="section-header">
+        <h1>Work</h1>
+        <p>A project I built to solve a problem I kept running into.</p>
+      </div>
+
+      <div class="project-card">
+        <h2>Lost and Found Portal</h2>
+        <div class="meta">College campus project &mdash; 2025</div>
+
+        <p>
+          Every semester, students lose things on campus — water bottles, notebooks, chargers, ID cards, sometimes laptops. Most of it never gets returned because there's no central place to report or search for lost items. I built this portal to fix that.
+        </p>
+
+        <p>
+          The idea is simple: anyone on campus can report an item they've lost or found. Each listing stores a description, location, timestamp, and contact details. When a lost item matches a found item — for instance, "blue water bottle near the library" on both ends — the system flags a potential match and connects the two people.
+        </p>
+
+        <p>
+          There's no sign-up, no accounts. Just a form and a searchable feed. Data lives in localStorage and the matching works with basic keyword comparison. I wanted it to feel like a community notice board — but one that actually helps you find your stuff.
+        </p>
+
+        <div class="tags">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>localStorage</span>
+        </div>
+
+        <div class="links">
+          <a href="#">View on GitHub</a>
+          <a href="#">Live demo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="page">
+      <p>&copy; 2026 Aditya Sharma</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const navbar = document.getElementById('navbar');
+    toggle.addEventListener('click', () => {
+      navbar.classList.toggle('open');
+      toggle.textContent = navbar.classList.contains('open') ? 'Close' : 'Menu';
+    });
+    navbar.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navbar.classList.remove('open');
+        toggle.textContent = 'Menu';
+      });
+    });
+  </script>
+</body>
+</html>

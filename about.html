@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Aditya Sharma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="page">
+      <a href="index.html" class="logo">ADITYA</a>
+      <button class="mobile-toggle" id="menuToggle" aria-label="Menu">Menu</button>
+      <ul class="navbar" id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="section-header">
+        <h1>About</h1>
+        <p>Who I am, what I do, and what I'm curious about.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm an engineering student at MIT Academy of Engineering in Pune. I started building websites because I wanted to understand how the internet worked — I just never stopped.
+          </p>
+          <p>
+            Right now I work with HTML, CSS, and JavaScript. What drives me is the intersection of the web and emerging technology — augmented reality, virtual reality, artificial intelligence, and machine learning. I spend time reading, prototyping, and figuring out how these tools can make digital experiences feel less like interfaces and more like extensions of the real world.
+          </p>
+          <p>
+            I think the best technology is the kind you don't notice. Whether it's an AR overlay on a webcam or a lightweight ML model that adapts to how you use an app, I'm interested in building things that feel intuitive — almost invisible.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-item">
+              <div class="num">2024</div>
+              <div class="lbl">started building</div>
+            </div>
+            <div class="stat-item">
+              <div class="num">3+</div>
+              <div class="lbl">projects</div>
+            </div>
+            <div class="stat-item">
+              <div class="num">8+</div>
+              <div class="lbl">technologies</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-box">
+          <h2>Technologies & interests</h2>
+          <div class="skills-grid">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Responsive Design</span>
+            <span>Git &amp; GitHub</span>
+            <span>AR / VR</span>
+            <span>AI / ML</span>
+            <span>Computer Vision</span>
+            <span>Python</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="page">
+      <p>&copy; 2026 Aditya Sharma</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const navbar = document.getElementById('navbar');
+    toggle.addEventListener('click', () => {
+      navbar.classList.toggle('open');
+      toggle.textContent = navbar.classList.contains('open') ? 'Close' : 'Menu';
+    });
+    navbar.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navbar.classList.remove('open');
+        toggle.textContent = 'Menu';
+      });
+    });
+  </script>
+</body>
+</html>

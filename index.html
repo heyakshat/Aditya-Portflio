@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Sharma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="page">
+      <a href="index.html" class="logo">ADITYA</a>
+      <button class="mobile-toggle" id="menuToggle" aria-label="Menu">Menu</button>
+      <ul class="navbar" id="navbar">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <h1>Aditya <span>Sharma</span></h1>
+      <p>Engineering student at MIT Academy of Engineering, Pune. I build for the web and I'm interested in AR, VR, AI — anything where software starts to feel like it belongs outside a screen.</p>
+      <span class="tag">Front-end &bull; AR/VR &bull; AI/ML</span>
+      <div class="actions">
+        <a href="projects.html" class="btn btn-primary">See my work</a>
+        <a href="contact.html" class="btn btn-outline">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="page">
+      <p>&copy; 2026 Aditya Sharma</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const navbar = document.getElementById('navbar');
+    toggle.addEventListener('click', () => {
+      navbar.classList.toggle('open');
+      toggle.textContent = navbar.classList.contains('open') ? 'Close' : 'Menu';
+    });
+    navbar.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navbar.classList.remove('open');
+        toggle.textContent = 'Menu';
+      });
+    });
+  </script>
+</body>
+</html>
